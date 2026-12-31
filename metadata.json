@@ -1,0 +1,6 @@
+{
+  "name": "MediMate Caregiver Console",
+  "description": "Smart medication adherence tracker and caretaker alert console for the MediMate ESP32 + DS3231 Medication Reminder Box.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
